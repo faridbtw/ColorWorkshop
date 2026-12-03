@@ -1,0 +1,7 @@
+.DS_Store
+/build/
+/assets/wallpaper-bridge.jar
+*.apk
+*.jks
+*.keystore
+*.p12

@@ -1,0 +1,4 @@
+<resources>
+    <color name="turtle_icon_background">@android:color/system_primary_container_dark</color>
+    <color name="turtle_icon_foreground">@android:color/system_on_primary_container_dark</color>
+</resources>
